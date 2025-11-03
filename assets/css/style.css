@@ -1,0 +1,303 @@
+/* 🌈 Modern Colorful Resume Website Styles */
+/* You can change the theme colors below if you want */
+:root {
+  --primary: #6a11cb;
+  --secondary: #2575fc;
+  --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
+  --light-bg: #f4f7fe;
+  --text-dark: #1a1a1a;
+  --text-light: #fff;
+  --muted: #666;
+  --card-bg: #ffffff;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Basic reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  background: var(--light-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* --- Header --- */
+.site-header {
+  background: var(--gradient);
+  color: var(--text-light);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-header.small {
+  padding: 0.7rem 0;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.site-header h1 {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  margin-right: 10px;
+  box-shadow: var(--shadow);
+}
+
+.tagline {
+  color: #e2e8ff;
+  font-size: 0.95rem;
+}
+
+/* --- Navigation --- */
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* --- Main content --- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.main-content {
+  padding: 2rem 0;
+}
+
+/* --- Hero section --- */
+.hero {
+  background: var(--gradient);
+  color: var(--text-light);
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  animation: fadeIn 1s ease;
+}
+
+.hero h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0.5rem auto;
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #fff;
+  color: var(--secondary);
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+.btn:hover {
+  background: var(--secondary);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn.ghost:hover {
+  background: #fff;
+  color: var(--primary);
+}
+
+/* --- Skills section --- */
+.skills {
+  margin-top: 2rem;
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.skills h3 {
+  color: var(--primary);
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  list-style: none;
+}
+
+.skill-list li {
+  background: var(--gradient);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 500;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s;
+}
+
+.skill-list li:hover {
+  transform: translateY(-3px);
+}
+
+/* --- Resume / Biodata Cards --- */
+section {
+  margin-bottom: 2rem;
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  animation: fadeInUp 0.6s ease both;
+}
+
+section h2 {
+  color: var(--primary);
+  border-bottom: 2px solid var(--secondary);
+  display: inline-block;
+  margin-bottom: 0.8rem;
+}
+
+.timeline li {
+  margin: 0.6rem 0;
+}
+
+/* --- Biodata table --- */
+.biodata-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 1rem;
+}
+
+.biodata-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.biodata-table th {
+  text-align: left;
+  padding: 8px;
+  color: var(--secondary);
+  width: 180px;
+}
+
+.biodata-table td {
+  padding: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* --- Contact form --- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+input,
+textarea {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(106, 17, 203, 0.3);
+}
+
+/* --- Footer --- */
+.site-footer {
+  text-align: center;
+  padding: 1rem 0;
+  color: var(--muted);
+  background: var(--gradient);
+  color: #fff;
+  margin-top: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* --- Animations --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Responsive design --- */
+@media (max-width: 768px) {
+  .biodata-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .avatar {
+    margin: 0 auto 0.5rem;
+  }
+  .hero h2 {
+    font-size: 1.4rem;
+  }
+}
